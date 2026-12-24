@@ -1,0 +1,7 @@
+{
+  "seed": 4655,
+  "multi_anchor_cases": 200,
+  "multi_anchor_max_error": 7.216449660063518e-16,
+  "dp_cases": 300,
+  "dp_max_error": 0
+}

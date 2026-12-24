@@ -1,0 +1,9 @@
+# Addendum 3 replication run log
+
+The authoritative copy is `MyDrive/DG2/addenda/ADDENDUM_3_RUN_LOG.md` on the author's Google Drive. The launcher appended the two entries below while the runs were executing. The text is reproduced here from the launcher code; the folder names that the launcher appended carry timestamps that are recorded only in the Drive copy. Events 3–5 are from the operator's record.
+
+1. 2026-12-23, first launch (launcher v1, no `__main__` guard): Qwen3.5-9B failed at engine start-up, before any generation. vLLM's multiprocessing engine needs the guard. This was a launcher bug, not a model or hardware failure, so the pre-specified fallback condition was not met. The automatic switch to Ministral was stopped by hand, and its partial folder was moved to `runs_aborted/`. The launcher was fixed (v2).
+2. 2026-12-23, second launch: Qwen3.5-9B failed at engine start-up with "max_num_seqs (256) exceeds available Mamba cache blocks (81)". This is a scheduler setting, not a failure to load, so the fallback condition was not met. The automatic switch to Ministral was stopped by hand: 512 or more Ministral outputs were moved to `runs_aborted/` and excluded. Restarted with max_num_seqs = 64 (launcher v2). This changes batch size only: prompts, sampling settings, seeds, token limits and scoring are unchanged.
+3. 2026-12-23 20:11 to 2026-12-24 03:26 UTC: Qwen3.5-9B complete (21,000 + 2,000 outputs; think-leak 0.0%; repro labels 198/200).
+4. 2026-12-24: the controlling PC restarted during the Granite run, and the Colab runtime was lost. 14,336 of 19,000 stage-1 outputs were already on Drive. The run was restarted with launcher v3, which skips models whose summary marks them complete. Granite resumed from the saved records.
+5. 2026-12-24 09:07 UTC: Granite-4.1-8B complete (21,000 unique keys + 2,000; think-leak 0.0%; repro labels 199/200). Scoring and packaging done; temporary notebook cell removed; runtime deleted.

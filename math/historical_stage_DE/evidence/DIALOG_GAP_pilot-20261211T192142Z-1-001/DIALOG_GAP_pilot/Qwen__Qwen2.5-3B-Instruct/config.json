@@ -1,0 +1,10 @@
+{
+  "repo": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "task_sha": "0d4bcae0b9c29423a70fc748651cd706ef3c155cb6f8b0359a39103d16efbfba",
+  "max_new_tokens": 512,
+  "torch": "2.14.1+cu130",
+  "transformers": "4.51.3",
+  "gpu": "Tesla T4",
+  "decoding": "greedy"
+}

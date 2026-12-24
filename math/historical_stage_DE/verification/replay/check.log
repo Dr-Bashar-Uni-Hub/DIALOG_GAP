@@ -1,0 +1,54 @@
+{
+  "allenai/ai2_arc": {
+    "A": 0.805,
+    "R": 0.76,
+    "unresolved": 0,
+    "fixed_cycle_joint_hoeffding": 0,
+    "fixed_cycle_plugin": 0.6599999999999999,
+    "direct_lower": 0.6403443031678688,
+    "split_mean": [
+      0.0,
+      0.5819061409600453
+    ],
+    "split_positive": [
+      0,
+      200
+    ],
+    "equal_call_sim_mean": [
+      0.0,
+      0.6411599260415772
+    ],
+    "equal_call_sim_positive": [
+      0,
+      500
+    ],
+    "equal_call_sim_n": 500
+  },
+  "openai/gsm8k": {
+    "A": 0.79,
+    "R": 0.58,
+    "unresolved": 8,
+    "fixed_cycle_joint_hoeffding": 0,
+    "fixed_cycle_plugin": 0.26,
+    "direct_lower": 0.4539891630676904,
+    "split_mean": [
+      0.0,
+      0.3935255108177935
+    ],
+    "split_positive": [
+      0,
+      200
+    ],
+    "equal_call_sim_mean": [
+      0.0,
+      0.45704062697958103
+    ],
+    "equal_call_sim_positive": [
+      0,
+      500
+    ],
+    "equal_call_sim_n": 500
+  }
+}
+
+--- stderr ---

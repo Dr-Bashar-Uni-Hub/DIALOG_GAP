@@ -1,0 +1,46 @@
+{
+  "Qwen__Qwen2.5-3B-Instruct": {
+    "allenai/ai2_arc": {
+      "complete": 50,
+      "incomplete": 0,
+      "ambiguous": 100,
+      "strict": {
+        "A": 0.605,
+        "R": 0.28,
+        "gap": 0.32499999999999996,
+        "sharp_plugin": 0.019999999999999907,
+        "confidence_certificate": 0,
+        "direct_lower": 0.17790319764431659
+      },
+      "optimistic_sensitivity": {
+        "A": 0.855,
+        "R": 0.78,
+        "gap": 0.07499999999999996,
+        "sharp_plugin": 0.6599999999999999,
+        "confidence_certificate": 0,
+        "direct_lower": 0.6622255149585821
+      }
+    },
+    "openai/gsm8k": {
+      "complete": 50,
+      "incomplete": 0,
+      "ambiguous": 43,
+      "strict": {
+        "A": 0.7275,
+        "R": 0.36,
+        "gap": 0.36750000000000005,
+        "sharp_plugin": 0.05999999999999994,
+        "confidence_certificate": 0,
+        "direct_lower": 0.2472058936171373
+      },
+      "optimistic_sensitivity": {
+        "A": 0.835,
+        "R": 0.62,
+        "gap": 0.21499999999999997,
+        "sharp_plugin": 0.36,
+        "confidence_certificate": 0,
+        "direct_lower": 0.4939592521087936
+      }
+    }
+  }
+}
