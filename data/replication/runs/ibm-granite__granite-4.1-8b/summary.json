@@ -1,0 +1,16 @@
+{
+  "model": "ibm-granite/granite-4.1-8b",
+  "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+  "unique": 21000,
+  "expected": 21000,
+  "complete": true,
+  "addendum1_unique": 2000,
+  "hit_token_limit": 9,
+  "think_leak_first512": 0.0,
+  "repro": {
+    "n": 200,
+    "identical_text": 126,
+    "identical_label": 199
+  },
+  "finished": "2026-12-24 09:07:33"
+}

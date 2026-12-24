@@ -1,0 +1,17 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "revision": "0e9e39f249a16976918f6564b8830bc894c89659",
+  "generations": 21000,
+  "unique": 21000,
+  "expected": 21000,
+  "complete": true,
+  "hit_token_limit": 282,
+  "input_tokens": 2722523,
+  "output_tokens": 1953586,
+  "repro": {
+    "n": 200,
+    "identical_text": 162,
+    "identical_label": 197
+  },
+  "finished": "2026-12-21 19:57:04"
+}

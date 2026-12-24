@@ -1,0 +1,3 @@
+The data, model outputs and annotations in data/ and annotation/ are licensed under the Creative Commons Attribution-ShareAlike 4.0 International licence (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/
+
+They contain questions from ARC-Challenge (AI2, CC BY-SA 4.0) and GSM8K (OpenAI, MIT licence), and outputs of the models listed in environment/ENVIRONMENT.md, each subject to its own licence or terms of use.

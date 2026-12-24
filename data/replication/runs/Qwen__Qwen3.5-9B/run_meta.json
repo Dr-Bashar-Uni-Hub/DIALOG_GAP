@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-23 20:11:39",
+  "model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "dg2_version": "dg2-1.0",
+  "replication_addendum": 3,
+  "dry_run": false,
+  "loader": {
+    "llm_kwargs": {
+      "language_model_only": true,
+      "max_num_seqs": 64
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    }
+  },
+  "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.24.1"
+  }
+}

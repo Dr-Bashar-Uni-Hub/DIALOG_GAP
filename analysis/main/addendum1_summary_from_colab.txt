@@ -1,0 +1,9 @@
+DG2 addendum 1 (rudeness vs brevity), strict scoring, 500 tasks per cell, Holm across 3 comparisons x 3 models per dataset.
+model | dataset | acc F0 B1 R1 S2 | median tokens F0 B1 R1 S2 | Holm p: B1vsF0 R1vsF0 S2vsB1
+Qwen/Qwen2.5-7B-Instruct|gsm8k | 0.874 0.324 0.814 0.272 | 199 6 185 6 | 5.4e-72 2.2e-03 1.8e-03
+Qwen/Qwen2.5-7B-Instruct|arc | 0.872 0.882 0.892 0.896 | 4 4 4 4 | 1.0e+00 5.1e-01 3.5e-01
+meta-llama/Llama-3.1-8B-Instruct|gsm8k | 0.844 0.800 0.832 0.646 | 136 88 137 72 | 3.5e-02 9.4e-01 5.9e-12
+meta-llama/Llama-3.1-8B-Instruct|arc | 0.840 0.822 0.826 0.826 | 4 4 4 4 | 7.3e-01 8.4e-01 1.0e+00
+mistralai/Mistral-7B-Instruct-v0.3|gsm8k | 0.126 0.076 0.090 0.078 | 96 14 102 11 | 4.9e-04 3.2e-02 1.0e+00
+mistralai/Mistral-7B-Instruct-v0.3|arc | 0.760 0.780 0.762 0.774 | 14 14 14 14 | 5.1e-01 1.0e+00 1.0e+00
+Full outputs: MyDrive/DG2/DG2_addendum1_results.zip and runs/<model>/addendum1.jsonl

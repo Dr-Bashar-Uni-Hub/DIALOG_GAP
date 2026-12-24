@@ -1,0 +1,92 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct|arc": {
+    "n": 500,
+    "A": 0.8935,
+    "R": 0.828,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.8117,
+    "pairwise_LP_upper": 0.848,
+    "min_single_acc": 0.872
+  },
+  "Qwen/Qwen2.5-7B-Instruct|gsm8k": {
+    "n": 500,
+    "A": 0.83,
+    "R": 0.244,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.152,
+    "pairwise_LP_upper": 0.258,
+    "min_single_acc": 0.272
+  },
+  "Qwen/Qwen3.5-9B|arc": {
+    "n": 500,
+    "A": 0.9617,
+    "R": 0.908,
+    "union_lower": 0.502,
+    "pairwise_LP_lower": 0.874,
+    "pairwise_LP_upper": 0.932,
+    "min_single_acc": 0.954
+  },
+  "Qwen/Qwen3.5-9B|gsm8k": {
+    "n": 500,
+    "A": 0.8895,
+    "R": 0.282,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.262,
+    "pairwise_LP_upper": 0.304,
+    "min_single_acc": 0.322
+  },
+  "ibm-granite/granite-4.1-8b|arc": {
+    "n": 500,
+    "A": 0.9146,
+    "R": 0.836,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.7614,
+    "pairwise_LP_upper": 0.876,
+    "min_single_acc": 0.902
+  },
+  "ibm-granite/granite-4.1-8b|gsm8k": {
+    "n": 500,
+    "A": 0.9334,
+    "R": 0.884,
+    "union_lower": 0.134,
+    "pairwise_LP_lower": 0.8575,
+    "pairwise_LP_upper": 0.908,
+    "min_single_acc": 0.926
+  },
+  "meta-llama/Llama-3.1-8B-Instruct|arc": {
+    "n": 500,
+    "A": 0.8312,
+    "R": 0.752,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.71,
+    "pairwise_LP_upper": 0.782,
+    "min_single_acc": 0.818
+  },
+  "meta-llama/Llama-3.1-8B-Instruct|gsm8k": {
+    "n": 500,
+    "A": 0.8237,
+    "R": 0.502,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.288,
+    "pairwise_LP_upper": 0.594,
+    "min_single_acc": 0.646
+  },
+  "mistralai/Mistral-7B-Instruct-v0.3|arc": {
+    "n": 500,
+    "A": 0.7671,
+    "R": 0.652,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.5586,
+    "pairwise_LP_upper": 0.706,
+    "min_single_acc": 0.748
+  },
+  "mistralai/Mistral-7B-Instruct-v0.3|gsm8k": {
+    "n": 500,
+    "A": 0.126,
+    "R": 0.03,
+    "union_lower": 0,
+    "pairwise_LP_lower": 0.0,
+    "pairwise_LP_upper": 0.042,
+    "min_single_acc": 0.078
+  }
+}

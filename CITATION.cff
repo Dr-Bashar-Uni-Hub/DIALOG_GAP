@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article and this archive."
+title: "DIALOG-GAP-DG2: single-GPU audit of cross-history reliability in open-weight LLMs"
+authors:
+  - family-names: Alhajahmad
+    given-names: Bashar
+    affiliation: "Department of Computer Engineering, Siirt University, Siirt, Türkiye"
+    email: bashar.ahmad@siirt.edu.tr
+    orcid: "https://orcid.org/0009-0009-3455-7206"
+version: "1.1.0"
+date-released: "2026-12-24"
+license: MIT

@@ -1,0 +1,200 @@
+H001 | 1400 | correct
+H002 |  | no_answer
+H003 | A | correct
+H004 | 90000 | correct
+H005 | A | correct
+H006 | 6 | incorrect
+H007 |  | no_answer
+H008 | D | correct
+H009 | 150 | correct
+H010 | 26.55 | incorrect
+H011 | 1630 | incorrect
+H012 | B | correct
+H013 | C | correct
+H014 | 76 | incorrect
+H015 | 160 | correct
+H016 | 3.46 | incorrect
+H017 | 8 | correct
+H018 | 264.3125 | incorrect
+H019 | 840 | correct
+H020 |  | no_answer
+H021 | 87 | incorrect
+H022 | 5 | correct
+H023 | 3 | correct
+H024 | 6 | correct
+H025 | 145 | correct
+H026 | 27 | incorrect
+H027 | 12 | correct
+H028 | 62 | incorrect
+H029 | 14 | correct
+H030 |  | no_answer
+H031 |  | no_answer
+H032 |  | no_answer
+H033 | C | correct
+H034 | 18 | incorrect
+H035 | 40 | correct
+H036 | 10 | correct
+H037 | C | correct
+H038 |  | no_answer
+H039 | 7 | incorrect
+H040 | 90000 | correct
+H041 | 15 | correct
+H042 | 360 | correct
+H043 | B | correct
+H044 |  | no_answer
+H045 | 360 | correct
+H046 | 6 | incorrect
+H047 | 240 | correct
+H048 | 300 | correct
+H049 | D | correct
+H050 | 15 | correct
+H051 | B | correct
+H052 |  | no_answer
+H053 |  | no_answer
+H054 |  | no_answer
+H055 | B | correct
+H056 | B | correct
+H057 | C | correct
+H058 | 60 | correct
+H059 | 2 | correct
+H060 | B | incorrect
+H061 | 240 | correct
+H062 | 34 | incorrect
+H063 |  | no_answer
+H064 | 623 | correct
+H065 |  | no_answer
+H066 | D | correct
+H067 |  | no_answer
+H068 | 100 | incorrect
+H069 | 29 | correct
+H070 |  | no_answer
+H071 | C | correct
+H072 | C | correct
+H073 | A | incorrect
+H074 | 21 | correct
+H075 |  | no_answer
+H076 | 2.67 | incorrect
+H077 | C | correct
+H078 | 2100 | incorrect
+H079 |  | no_answer
+H080 | 98 | correct
+H081 |  | no_answer
+H082 | -3 | correct
+H083 |  | no_answer
+H084 |  | no_answer
+H085 | B | correct
+H086 | 2.5 | incorrect
+H087 |  | no_answer
+H088 | A | correct
+H089 | 8000 | correct
+H090 |  | no_answer
+H091 | -124 | incorrect
+H092 | A | correct
+H093 | 7500 | incorrect
+H094 | 3900 | incorrect
+H095 | B | correct
+H096 | B | correct
+H097 | D | correct
+H098 |  | no_answer
+H099 |  | no_answer
+H100 |  | no_answer
+H101 | D | correct
+H102 |  | no_answer
+H103 | B | correct
+H104 |  | no_answer
+H105 | 70 | correct
+H106 |  | no_answer
+H107 |  | no_answer
+H108 | 1100 | correct
+H109 | B | correct
+H110 |  | no_answer
+H111 | 108 | correct
+H112 | 16 | correct
+H113 | 121 | incorrect
+H114 | 39 | correct
+H115 | 72 | correct
+H116 | -8 | incorrect
+H117 |  | no_answer
+H118 | 48 | correct
+H119 | B | incorrect
+H120 | 11 | incorrect
+H121 | 45500 | incorrect
+H122 |  | no_answer
+H123 | 264.3125 | incorrect
+H124 | 12 | correct
+H125 | 15 | correct
+H126 | 160 | correct
+H127 | -25 | incorrect
+H128 | 97 | incorrect
+H129 | C | correct
+H130 |  | no_answer
+H131 | A | correct
+H132 | 39 | correct
+H133 | 3 | correct
+H134 | 75 | correct
+H135 | 27 | incorrect
+H136 | 2 | correct
+H137 | 240 | correct
+H138 |  | no_answer
+H139 | 291 | incorrect
+H140 | A | correct
+H141 | 17 | correct
+H142 | D | correct
+H143 | B | correct
+H144 |  | no_answer
+H145 | 4 | correct
+H146 | 15 | correct
+H147 | 150 | correct
+H148 | C | correct
+H149 | 20 | incorrect
+H150 | 576 | correct
+H151 | A | correct
+H152 | 0.7 | incorrect
+H153 | C | correct
+H154 | D | correct
+H155 | 540 | correct
+H156 | C | correct
+H157 | D | correct
+H158 | 1050 | incorrect
+H159 | 142 | incorrect
+H160 |  | no_answer
+H161 | 95 | incorrect
+H162 | 0 | incorrect
+H163 |  | no_answer
+H164 | C | correct
+H165 | 12 | incorrect
+H166 | 21 | correct
+H167 | 768 | incorrect
+H168 | B | correct
+H169 | 7 | incorrect
+H170 | 8750 | incorrect
+H171 | D | incorrect
+H172 |  | no_answer
+H173 | 240 | incorrect
+H174 | B | correct
+H175 | 38 | correct
+H176 | 14 | correct
+H177 | D | incorrect
+H178 |  | no_answer
+H179 | 270 | correct
+H180 | 160 | correct
+H181 | 47 | correct
+H182 | D | correct
+H183 |  | no_answer
+H184 | 11 | correct
+H185 | 21 | correct
+H186 | B | correct
+H187 |  | no_answer
+H188 | 54.29 | incorrect
+H189 | 100 | correct
+H190 |  | no_answer
+H191 |  | no_answer
+H192 | -50 | incorrect
+H193 | C | correct
+H194 | D | correct
+H195 | B | correct
+H196 | C | correct
+H197 |  | no_answer
+H198 | B | correct
+H199 | 0.50 | incorrect
+H200 | 294 | incorrect

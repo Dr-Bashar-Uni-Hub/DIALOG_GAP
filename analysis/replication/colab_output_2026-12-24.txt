@@ -1,0 +1,10 @@
+Qwen/Qwen3.5-9B CHILD SUMMARY {"revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a", "unique": 21000, "complete": true, "addendum1_unique": 2000, "hit_token_limit": 268, "think_leak_first512": 0.0, "repro": {"n": 200, "identical_text": 126, "identical_label": 198}, "finished": "2026-12-24 03:25:58", loader: max_num_seqs=64}
+ibm-granite/granite-4.1-8b CHILD SUMMARY {"revision": "1504002f650e656a0a3789d99574df12e3e94ed0", "unique": 21000, "complete": true, "addendum1_unique": 2000, "hit_token_limit": 9, "think_leak_first512": 0.0, "repro": {"n": 200, "identical_text": 126, "identical_label": 199}, "finished": "2026-12-24 09:07:33"}
+(Granite resumed after a PC restart at 14336/19000 stage-1 rows)
+
+model | dataset | acc F0 S2 B1 R1 C0 P0 P1 | unresolved% max over conditions
+Qwen/Qwen3.5-9B | gsm8k | 0.93 0.32 0.31 0.93 0.90 0.94 0.91 | 4.4%
+Qwen/Qwen3.5-9B | arc | 0.96 0.95 0.95 0.96 0.33 0.97 0.91 | 65.8%
+ibm-granite/granite-4.1-8b | gsm8k | 0.93 0.93 0.93 0.93 0.92 0.93 0.94 | 0.4%
+ibm-granite/granite-4.1-8b | arc | 0.92 0.91 0.91 0.92 0.91 0.92 0.92 | 0.8%
+Saved /content/drive/MyDrive/DG2/DG2_replication_results.zip (4.8 MB)

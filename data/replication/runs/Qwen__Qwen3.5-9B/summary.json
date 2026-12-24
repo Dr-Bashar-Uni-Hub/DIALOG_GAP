@@ -1,0 +1,16 @@
+{
+  "model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "unique": 21000,
+  "expected": 21000,
+  "complete": true,
+  "addendum1_unique": 2000,
+  "hit_token_limit": 268,
+  "think_leak_first512": 0.0,
+  "repro": {
+    "n": 200,
+    "identical_text": 126,
+    "identical_label": 198
+  },
+  "finished": "2026-12-24 03:25:58"
+}

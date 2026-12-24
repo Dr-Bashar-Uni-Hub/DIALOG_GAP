@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "generations": 21000,
+  "unique": 21000,
+  "expected": 21000,
+  "complete": true,
+  "hit_token_limit": 5,
+  "input_tokens": 2660318,
+  "output_tokens": 1894890,
+  "repro": {
+    "n": 200,
+    "identical_text": 171,
+    "identical_label": 198
+  },
+  "finished": "2026-12-18 09:04:01"
+}

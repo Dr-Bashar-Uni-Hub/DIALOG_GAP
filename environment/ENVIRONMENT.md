@@ -1,0 +1,13 @@
+# Environment
+- Hardware: one NVIDIA L4 (24 GB), Google Colab Pro; driver 580.82.07.
+- Software for generation (all runs): Python 3.13.18; vLLM 0.35.0; PyTorch 2.14.0+cu130; Transformers 5.24.1.
+- Precision: bfloat16; max_model_len 4096; max_new_tokens 1024; gpu_memory_utilization 0.90.
+- Replication loader settings: Qwen3.5-9B with language_model_only=True, max_num_seqs=64 and enable_thinking=False; Granite-4.1-8B with defaults.
+- Model revisions (Hugging Face commit hashes):
+  - Qwen/Qwen2.5-7B-Instruct a09a35458c702b33eeacc393d103063234e8bc28
+  - meta-llama/Llama-3.1-8B-Instruct 0e9e39f249a16976918f6564b8830bc894c89659
+  - mistralai/Mistral-7B-Instruct-v0.3 c170c708c41dac9275d15a8fff4eca08d52bab71
+  - Qwen/Qwen3.5-9B c202236235762e1c871ad0ccb60c8ee5ba337b9a
+  - ibm-granite/granite-4.1-8b 1504002f650e656a0a3789d99574df12e3e94ed0
+- Datasets: openai/gsm8k at 740312add88f781978c0658806c59bc2815b9866; allenai/ai2_arc (revision recorded per task in kit/design/tasks_confirmatory.jsonl).
+- Analysis (CPU): Python 3.13; numpy, scipy (HiGHS LP solver), pandas, matplotlib, openpyxl; see requirements.txt.

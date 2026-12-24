@@ -1,0 +1,16 @@
+{
+  "note": "Run notebook 01 once per model, all on the same GPU type (L4). Revisions are resolved to commit hashes at run time and recorded. Change this list only before the first confirmatory run, and record the change in CHANGELOG.md.",
+  "primary": [
+    {"id": "Qwen/Qwen2.5-7B-Instruct", "gated": false},
+    {"id": "meta-llama/Llama-3.1-8B-Instruct", "gated": true},
+    {"id": "mistralai/Mistral-7B-Instruct-v0.3", "gated": true}
+  ],
+  "optional_continuity": [
+    {"id": "Qwen/Qwen2.5-3B-Instruct", "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1", "gated": false,
+     "why": "the pilot checkpoint; links the confirmatory study to the 800 pilot outputs"}
+  ],
+  "dtype": "bfloat16",
+  "max_model_len": 4096,
+  "max_new_tokens": 1024,
+  "gpu_memory_utilization": 0.90
+}

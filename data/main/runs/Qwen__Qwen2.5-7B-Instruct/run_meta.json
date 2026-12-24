@@ -1,0 +1,21 @@
+{
+  "started": "2026-12-18 08:13:27",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "gpu": "NVIDIA L4, 580.82.07, 23034 MiB",
+  "versions": {
+    "vllm": "0.35.0",
+    "torch": "2.14.0+cu130",
+    "transformers": "5.24.1"
+  },
+  "python": "3.13.18",
+  "dg2_version": "dg2-1.0",
+  "kit_sha256": {
+    "dg2.py": "1b24e2426e5367726b83a8fa6042517083fcfa16ab10aef61c5e8b65a47ca81d",
+    "PROTOCOL.md": "52c0bd6ac608d45e1dafcb7c0e791c346c683aa95ebb9a37ed6d6042f6da73a7",
+    "design/tasks_confirmatory.jsonl": "85cf8032b059f66e9ffb6f414be9cbdd8b7c59be5ab3f9e133a9a615df09f6e4",
+    "design/tasks_pilot.jsonl": "00539d310014c2fce4e356e84ce1188f501108b5448a3e89c279f2d040626e1c",
+    "design/models.json": "63a3d156b3e04bf1a12d5ecfc244a505e260c924bdbb8e8ea72665f7d267c96a"
+  },
+  "dry_run": false
+}
